@@ -1,0 +1,225 @@
+!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Horny Crabs 🦀</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Comic Sans MS', cursive, sans-serif;
+      transition: background 0.3s, color 0.3s;
+    }
+
+    body {
+      background: #fff0f5;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    /* Header */
+    header {
+      background: linear-gradient(135deg, #ff006e, #ffbe0b);
+      color: white;
+      padding: 40px 20px;
+      text-align: center;
+      border-bottom-left-radius: 40px;
+      border-bottom-right-radius: 40px;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+
+    nav {
+      margin-top: 10px;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 1.2rem;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    .btn-donate {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 12px 24px;
+      background: #ff9800;
+      color: white;
+      border: none;
+      border-radius: 30px;
+      font-size: 1.1rem;
+      cursor: pointer;
+      font-weight: bold;
+      text-decoration: none;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+
+    .btn-donate:hover {
+      background: #e68900;
+    }
+
+    /* Sections */
+    section {
+      padding: 60px 20px;
+      max-width: 1000px;
+      margin: auto;
+      text-align: center;
+    }
+
+    h2 {
+      margin-bottom: 20px;
+      font-size: 2rem;
+    }
+
+    .card {
+      background: white;
+      padding: 25px;
+      margin: 20px 0;
+      border-radius: 16px;
+      box-shadow: 0 6px 14px rgba(0,0,0,0.1);
+    }
+
+    .crab-emoji {
+      font-size: 4rem;
+      animation: bounce 1s infinite alternate;
+    }
+
+    @keyframes bounce {
+      from { transform: translateY(0); }
+      to { transform: translateY(-10px); }
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 25px;
+      background: #333;
+      color: white;
+      margin-top: 40px;
+      border-top-left-radius: 20px;
+      border-top-right-radius: 20px;
+    }
+
+    /* Dark Mode */
+    body.dark {
+      background: #1a1a1a;
+      color: #eee;
+    }
+
+    body.dark header {
+      background: linear-gradient(135deg, #5a189a, #ff006e);
+    }
+
+    body.dark nav a {
+      color: #fff;
+    }
+
+    body.dark .card {
+      background: #2a2a2a;
+      color: #eee;
+    }
+
+    body.dark footer {
+      background: #111;
+    }
+
+    /* Floating Toggle */
+    .toggle-btn {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      padding: 12px 16px;
+      border-radius: 50%;
+      border: none;
+      background: #ff006e;
+      color: white;
+      font-size: 1.2rem;
+      cursor: pointer;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    }
+
+    .toggle-btn:hover {
+      background: #d90429;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>🦀 Horny Crabs Club 🦀</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#crabs">Our Crabs</a>
+      <a href="#contact">Join Us</a>
+    </nav>
+    <a href="https://www.paypal.com/donate" target="_blank" class="btn-donate">💖 Donate to the Crabs</a>
+  </header>
+
+  <section id="about">
+    <h2>About Us</h2>
+    <div class="card">
+      <p>Welcome to the silliest corner of the internet — the Horny Crabs Club! 🦀💘</p>
+      <p>We’re not actually horny… we just really LOVE dancing, memes, and causing chaos on the beach.</p>
+      <div class="crab-emoji">🦀</div>
+    </div>
+  </section>
+
+  <section id="crabs">
+    <h2>Meet Our Crabs</h2>
+    <div class="card">🦀 Crabby McCrabface – Professional Side-Stepper</div>
+    <div class="card">🦀 Pinchy Pete – Strongest Claws in Town</div>
+    <div class="card">🦀 Lady Shellington – Queen of the Tidepool</div>
+  </section>
+
+  <section id="contact">
+    <h2>Join the Club</h2>
+    <div class="card">
+      <!-- Replace YOUR_FORMSPREE_ID with your actual Formspree endpoint -->
+      <form action="https://formspree.io/f/YOUR_FORMSPREE_ID" method="POST">
+        <label>Name:</label>
+        <input type="text" name="name" required>
+        <label>Email:</label>
+        <input type="email" name="email" required>
+        <label>Why do you love crabs?</label>
+        <textarea name="message" rows="5" required></textarea>
+        <button type="submit">Submit</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Horny Crabs Club | Side-step into the future 🦀</p>
+  </footer>
+
+  <!-- Toggle -->
+  <button class="toggle-btn" onclick="toggleMode()">🌙</button>
+
+  <script>
+    function toggleMode() {
+      document.body.classList.toggle("dark");
+      const btn = document.querySelector(".toggle-btn");
+      btn.textContent = document.body.classList.contains("dark") ? "☀️" : "🌙";
+      localStorage.setItem("theme", document.body.classList.contains("dark") ? "dark" : "light");
+    }
+
+    window.onload = () => {
+      if(localStorage.getItem("theme") === "dark"){
+        document.body.classList.add("dark");
+        document.querySelector(".toggle-btn").textContent = "☀️";
+      }
+    }
+  </script>
+
+</body>
+</html>
